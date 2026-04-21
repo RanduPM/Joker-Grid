@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Joker Grid</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div id="menu">
+        <img src="assets/logo1.png" alt="Joker Grid Logo" class="logo-principal">
+        <div class="botones-contenedor">
+            <button onclick="iniciarJuego('clasico')">Partida Clásica</button>
+            <button onclick="iniciarJuego('rapido')">Partida Rápida</button>
+            <button onclick="unirse()" class="btn-deshabilitado">Unirse a partida</button>
+            <button onclick="salir()">Salir</button>
+        </div>
+    </div>
+
+    <div id="juego" style="display:none;">
+        
+        <div id="marcador-container">
+            <div class="puntuacion x-score">
+                <span class="label">JUGADOR X</span>
+                <span id="score-x">0</span>
+            </div>
+            <div class="vs-divider">VS</div>
+            <div class="puntuacion o-score">
+                <span class="label">JUGADOR O</span>
+                <span id="score-o">0</span>
+            </div>
+        </div>
+
+        <div id="info-partida">
+            <div id="turno">Turno: X</div>
+            <div id="tiempo">Tiempo: 10</div>
+        </div>
+
+        <div class="contenedor-principal-juego">
+            <div id="cartas-X" class="mazo-lateral"></div>
+
+            <div id="tablero"></div>
+
+            <div id="cartas-O" class="mazo-lateral"></div>
+        </div>
+
+        <button onclick="volverMenu()" class="btn-volver">Volver al Menú</button>
+    </div>
+
+    <div id="victoria-final-overlay" style="display:none;">
+        <div class="victoria-content">
+            <img src="assets/grid_victoria_neon.jpg" alt="Victoria Joker Grid Neon" class="grid-ganador-neon">
+            
+            <h2 id="texto-ganador">¡JUGADOR X gana el Partido!</h2>
+            
+            <button onclick="volverMenu()" class="btn-volver btn-victoria">Volver al Menú</button>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
